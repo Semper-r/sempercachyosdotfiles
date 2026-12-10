@@ -1,0 +1,25 @@
+niri
+xwayland-satellite
+xdg-desktop-portal-gtk
+xdg-desktop-portal-gnome
+dux-shell
+matugen
+qt6-multimedia-ffmpeg
+gnome-keyring
+adw-gtk-theme
+qt6ct
+papirus-icon-theme
+gvfs
+gvfs-mtp
+ghostty
+cava
+# Dux Files optional dependencies
+bubblewrap
+ffmpegthumbnailer
+poppler
+udisks2
+polkit
+xdg-desktop-portal
+# maintenance and GPU offload helpers
+pacman-contrib
+nvidia-prime

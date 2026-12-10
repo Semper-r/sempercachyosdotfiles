@@ -1,0 +1,3 @@
+dux-search-bin
+dux-calendar-bin
+dux-files-bin

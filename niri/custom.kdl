@@ -1,0 +1,9 @@
+// DMS-managed rule files that dms setup didn't include
+include optional=true "dms/windowrules.kdl"
+include optional=true "dms/wpblur.kdl"
+window-rule {
+    match app-id="^com\\.mitchellh\\.ghostty$"
+    background-effect {
+        blur true
+    }
+}

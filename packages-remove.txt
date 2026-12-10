@@ -1,0 +1,20 @@
+# Installed by the CachyOS installer, not wanted here
+netctl
+jfsutils
+dmraid
+fsarchiver
+sg3_utils
+lsscsi
+cachyos-hello
+cachyos-packageinstaller
+glances
+awesome-terminal-fonts
+alacritty
+reflector
+micro
+cachyos-micro-settings
+vlc-plugins-all
+linux-cachyos-headers
+linux-cachyos-lts-headers
+cachyos-wallpapers
+ttf-meslo-nerd
