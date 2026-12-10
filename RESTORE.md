@@ -1,5 +1,3 @@
-cd ~/.config
-cat > RESTORE.md <<'EOF'
 # Restore on a fresh CachyOS install
 
 This rebuilds the whole setup (CachyOS with no desktop, plus niri and Dux Shell) from this repo.
@@ -52,8 +50,3 @@ Run these in order from the TTY:
     cp -a /tmp/dots/. ~/.config/
     bash ~/.config/post-install.sh
     reboot
-EOF
-git add RESTORE.md
-git commit -m "Clearer restore notes"
-git checkout-index -a -f --prefix="$HOME/Documents/dotfiles-export2/"
-git bundle create ~/Documents/dotfiles.bundle --all
