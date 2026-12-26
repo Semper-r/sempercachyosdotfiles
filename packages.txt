@@ -20,6 +20,5 @@ poppler
 udisks2
 polkit
 xdg-desktop-portal
-# maintenance and GPU offload helpers
+# maintenance
 pacman-contrib
-nvidia-prime
