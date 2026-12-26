@@ -8,7 +8,7 @@
 #        git clone <your-repo-or-bundle> /tmp/dots && cp -a /tmp/dots/. ~/.config/
 #   3. bash ~/.config/post-install.sh            (add --update-aur to rebuild newer AUR pkgs)
 #
-# GPU note: niri runs on the Intel iGPU on purpose; the NVIDIA card is for games via
+# GPU note: drivers come from the CachyOS installer (chwd). NVIDIA machines also get nvidia-prime.
 # PRIME offload (prime-run %command%). Nothing NVIDIA-specific is configured here.
 set -euo pipefail
 
