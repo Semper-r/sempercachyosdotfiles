@@ -50,10 +50,3 @@ Run these in order from the TTY:
     cp -a /tmp/dots/. ~/.config/
     bash ~/.config/post-install.sh
     reboot
-
-## Notes
-
-- Type `/tmp/dots`, not `/temp/dots`. A wrong path plus `sudo` leaves root-owned files behind. If that happens: `sudo chown -R "$USER": ~/.config`.
-- Run the script with `bash`, without `sudo`. It asks for your password itself when it needs it.
-- Run it from a text console (Ctrl+Alt+F2), not inside niri, so a crash of the session can't cut a build short.
-- NVIDIA machines also get `nvidia-prime`. Other machines skip it.
