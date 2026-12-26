@@ -94,6 +94,15 @@ if [[ -f "$CFG/aur-packages.txt" ]]; then
   done 3< <(list "$CFG/aur-packages.txt")
 fi
 
+# ------------------------------------------------------------------ GPU extras
+# Drivers come from the CachyOS installer (chwd). Only add helpers a GPU needs.
+log "GPU extras"
+if grep -qi nvidia < <(lspci 2>/dev/null); then
+  if pacman -T nvidia-prime >/dev/null; then skip "nvidia-prime"; else sudo pacman -S --needed nvidia-prime; fi
+else
+  skip "no NVIDIA GPU, nothing to add"
+fi
+
 # ------------------------------------------------------------ niri / DMS files
 log "niri / DMS config"
 if [[ ! -f "$CFG/niri/dms/binds.kdl" ]]; then
