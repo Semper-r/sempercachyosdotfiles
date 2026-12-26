@@ -1,3 +1,4 @@
 dux-search-bin
 dux-calendar-bin
 dux-files-bin
+dux-greeter-bin
